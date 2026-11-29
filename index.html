@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balemir | Bitlis’in yaylalarından doğal bal</title>
+<meta name="description" content="Balemir, Bitlis yaylalarından süzme çiçek balı, geven balı ve petek bal satar. 81 ile ücretsiz kargo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#" class="logo">Balemir</a>
+  <nav id="menu">
+    <a href="#urunler">Ürünler</a><a href="#firsat" class="hot">🔥 Fırsatlar</a><a href="#kampanya">Kuponlar</a><a href="#toplu">Toplu Satış</a><a href="#hikaye">Hikâyemiz</a><a href="#siparis">Sipariş</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a>
+  </nav>
+  <div class="nav-r">
+    <button class="cart-btn" id="openCart">Sepet <span id="cartCount">0</span></button>
+    <button class="burger" id="burger" aria-label="Menü">Menü</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <img class="hero-photo" src="images/hero.jpg" alt="" onerror="this.remove()" onload="this.parentElement.classList.add('has-photo')">
+  <div class="scene" aria-hidden="true">
+    <div class="sun" data-s="-.25"></div>
+    <svg class="layer" data-s=".12" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice">
+      <path d="M0 500L170 380 250 440 420 250 520 370 650 310 800 450 960 280 1100 410 1250 330 1440 470V800H0Z" fill="#A98263"/>
+      <path d="M420 250l-34 52 20-10 18 14 14-12 22 10z M960 280l-30 46 18-8 14 12 16-12 20 8z M650 310l-22 34 14-6 10 8 12-8 12 6z" fill="#FFF3DA"/>
+      <path d="M0 540L200 450 340 520 520 430 700 530 880 440 1060 530 1240 450 1440 540V800H0Z" fill="#8D8A5B" opacity=".9"/>
+    </svg>
+    <svg class="layer" data-s=".06" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice">
+      <path d="M0 610C200 540 380 590 560 565S900 520 1100 575 1340 580 1440 550V800H0Z" fill="#6B7A3B"/>
+      <g fill="#4B6B2E"><rect x="190" y="545" width="6" height="26" fill="#5B3D1E"/><circle cx="193" cy="535" r="24"/>
+      <rect x="260" y="552" width="6" height="22" fill="#5B3D1E"/><circle cx="263" cy="543" r="20"/>
+      <rect x="640" y="540" width="6" height="26" fill="#5B3D1E"/><circle cx="643" cy="530" r="23"/>
+      <rect x="720" y="545" width="6" height="22" fill="#5B3D1E"/><circle cx="723" cy="536" r="19"/></g>
+    </svg>
+    <svg class="layer" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMax slice">
+      <defs><g id="hive">
+        <rect x="8" y="90" width="9" height="16" fill="#6B4423"/><rect x="73" y="90" width="9" height="16" fill="#6B4423"/>
+        <rect x="0" y="34" width="90" height="56" rx="3" fill="#E4B26A"/>
+        <path d="M0 52h90M0 70h90" stroke="#B98544" stroke-width="2"/>
+        <rect x="32" y="74" width="26" height="8" rx="2" fill="#3B2410"/>
+        <path d="M-8 36L45 4l53 32z" fill="#8A5A2B"/>
+      </g></defs>
+      <path d="M0 690C240 650 480 710 720 680S1200 650 1440 695V800H0Z" fill="#3F5A2A"/>
+      <use href="#hive" transform="translate(1000 600)"/>
+      <use href="#hive" transform="translate(1135 622) scale(.9)"/>
+      <use href="#hive" transform="translate(1260 590) scale(1.12)"/>
+      <g id="flowers"></g>
+    </svg>
+  </div>
+  <div class="bees" id="bees" aria-hidden="true"></div>
+  <div class="hero-text">
+    <p class="kicker">Kovandan kavanoza, aracısız. Kasım kampanyası başladı!</p>
+    <h1>Balemir</h1>
+    <p class="lead">Gerçek bal pahalı değil, sahtesi pahalı. Nemrut’un eteklerinden süzme bal; ısıtılmadan, karıştırılmadan, kapınıza kadar bedava kargoyla.</p>
+    <p class="ship">81 ile ücretsiz kargo</p>
+    <div class="hero-cta">
+      <a href="#firsat" class="btn btn-dark">🔥 Fırsatı yakala</a><a href="#urunler" class="btn btn-line">Balları incele</a>
+      <a href="#hikaye" class="btn btn-line">Hikâyemiz</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>🔥 5 kg alana %17,5 indirim ⬢ Kapıda ödeme ⬢ 81 ile bedava kargo ⬢ Ara bulucu yok, direkt arıcıdan ⬢ Katkısız süzme bal ⬢ </span>
+  <span>🔥 5 kg alana %17,5 indirim ⬢ Kapıda ödeme ⬢ 81 ile bedava kargo ⬢ Ara bulucu yok, direkt arıcıdan ⬢ Katkısız süzme bal ⬢ </span>
+</div></div>
+
+
+<section class="trust"><div class="wrap trust-in">
+  <div><b>🚚 Bedava kargo</b><span>81 ilin her kapısına</span></div>
+  <div><b>💳 Kapıda ödeme</b><span>Nakit ya da kart, sen seç</span></div>
+  <div><b>🍯 Katkısız</b><span>Isıtılmaz, karıştırılmaz</span></div>
+  <div><b>💬 Canlı destek</b><span>WhatsApp’tan hemen yanıt</span></div>
+</div></section>
+
+<section class="flash" id="firsat"><div class="wrap flash-in">
+  <div class="flash-l">
+    <span class="flash-pill">⚡ KASIM FIRSATI</span>
+    <h2>Kış gelmeden kileri doldur!</h2>
+    <p>Sepete en az 1.500 ₺’lik bal ekle, <b>BESMINARE</b> ile <b>150 ₺ anında düşsün.</b> Toplu alımda %17,5’e varan indirim, üstüne kargo bizden.</p>
+    <div class="hero-cta"><button class="btn btn-dark" type="button" data-coupon="BESMINARE">Kuponu uygula</button><a class="btn btn-line" href="#toplu">Toplu fiyatlara bak</a></div>
+  </div>
+  <div class="flash-r" aria-label="Kampanya bitiş sayacı">
+    <small>Kampanyanın bitmesine</small>
+    <div class="cd"><div><b id="cdD">00</b><i>gün</i></div><div><b id="cdH">00</b><i>saat</i></div><div><b id="cdM">00</b><i>dk</i></div><div><b id="cdS">00</b><i>sn</i></div></div>
+    <small>Ay sonunda fiyatlar normale döner.</small>
+  </div>
+</div></section>
+
+<section class="promo" id="kampanya">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="eyebrow">Kampanyalar</p><h2>Kuponlar &amp; Fırsatlar</h2></div></div>
+    <div class="coupon-grid">
+      <div class="coupon reveal"><span class="c-val">%10</span><div><strong>BITLIS10</strong><small>Tüm ürünlerde geçerli</small></div><button class="c-btn" type="button" data-coupon="BITLIS10">Uygula</button></div>
+      <div class="coupon reveal"><span class="c-val">%7</span><div><strong>HOSGELDIN</strong><small>İlk siparişe özel</small></div><button class="c-btn" type="button" data-coupon="HOSGELDIN">Uygula</button></div>
+      <div class="coupon reveal"><span class="c-val">150₺</span><div><strong>BESMINARE</strong><small>1.500 ₺ ve üzeri sepette</small></div><button class="c-btn" type="button" data-coupon="BESMINARE">Uygula</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="urunler">
+  <div class="head reveal">
+    <div><p class="eyebrow">Ürünlerimiz</p><h2>Bu sezonun ballarını seç</h2></div>
+    <div class="filters" id="filters">
+      <button class="chip on" data-f="all">Tümü</button><button class="chip" data-f="suzme">Süzme</button>
+      <button class="chip" data-f="petek">Petek</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="bulk-sec" id="toplu">
+  <div class="wrap">
+    <div class="crazy-banner reveal">
+      <span class="crazy-pill">🔥 PATRON ÇILDIRDI!</span>
+      <strong>Süzme Balda Toplu Alıma Özel Dev İndirimler Başladı!</strong>
+      <span class="crazy-mini">81 ile ücretsiz kargo</span>
+    </div>
+    <div class="head reveal">
+      <div><p class="eyebrow">Süzme Bal · Fırsat Köşesi</p><h2>Toplu Satış <span class="crazy-tag">Patron Çıldırdı!</span></h2></div>
+      <div class="filters" id="bulkHoneySelect"></div>
+    </div>
+    <div class="bulk-wrap reveal">
+      <div class="bulk-spark" aria-hidden="true">%17,5’e<br>varan indirim!</div>
+      <div class="bulk-media" id="bulkMedia"></div>
+      <div class="bulk-info">
+        <p class="bulk-sub"><strong>Alım arttıkça fiyat düşer!</strong> Görselleri yana kaydırabilir, bal çeşidini seçip indirimli paketi hemen sepete ekleyebilirsiniz.</p>
+        <div class="bulk-grid" id="bulkGrid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="minare" id="besminare">
+  <div class="wrap minare-in">
+    <div class="minare-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="320" cy="60" r="34" fill="#FFE29A"/>
+        <path d="M0 200L80 150 150 185 230 130 310 180 400 140V260H0Z" fill="#6E5A44" opacity=".55"/>
+        <rect x="40" y="200" width="320" height="50" fill="#D9B27A"/>
+        <rect x="60" y="170" width="280" height="32" fill="#E8C690"/>
+        <path d="M170 170a30 30 0 0 1 60 0z" fill="#B98544"/>
+        <defs><g id="mn" fill="#F2D9A8" stroke="#B98544" stroke-width="1.5"><rect x="-6" y="70" width="12" height="100"/><rect x="-9" y="70" width="18" height="6"/><rect x="-9" y="104" width="18" height="5"/><path d="M-8 70h16l-8-30z" fill="#8A5A2B"/><path d="M0 40v-14" stroke="#3B2410" stroke-width="2"/></g></defs>
+        <use href="#mn" x="70" y="14"/><use href="#mn" x="135" y="4"/><use href="#mn" x="200" y="-4"/><use href="#mn" x="265" y="4"/><use href="#mn" x="330" y="14"/>
+        <g transform="translate(155 208)"><rect width="90" height="36" rx="5" fill="#F0A91F"/><rect x="8" y="9" width="74" height="18" rx="4" fill="#FFF1C9"/><text x="45" y="22" text-anchor="middle" font-size="11" font-weight="800" fill="#3B2410" font-family="sans-serif">Balemir</text></g>
+      </svg>
+    </div>
+    <div class="minare-txt reveal">
+      <span class="ad-tag">Reklam · Bitlis'in Lezzeti</span>
+      <h2>Beş Minare'nin şehrinden, sofranıza</h2>
+      <p>Bitlis'in simgesi Beş Minare'nin şehrinde, yayla çiçeklerinden arılarımızın topladığı bal şimdi kapınızda. Kovandan kavanoza, hiçbir şey eklenmeden.</p>
+      <ul><li>Bitlis yaylalarından süzme &amp; petek bal</li><li>81 ile ücretsiz kargo</li><li>Kapıda ödeme veya kredi kartı</li></ul>
+      <div class="hero-cta"><a class="btn btn-dark" href="#urunler">Bitlis ballarını gör</a><button class="btn btn-line" type="button" data-coupon="BESMINARE">BESMINARE kuponunu kullan</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="hikaye">
+  <div class="wrap">
+    <p class="eyebrow">Hikâyemiz</p>
+    <h2 class="reveal">Bal, rakımla tatlanır</h2>
+    <div class="bento">
+      <div class="b b-big reveal">
+        <h3>Yaylada başlar</h3>
+        <p>Bitlis’in yaylaları yaz boyunca geven, korunga ve yabani çiçeklerle dolar. Arılarımız bu çayırlarda çalışır; biz de kovanları mevsimine göre yaylaya taşırız.</p>
+        <p>Balı sıcak işleme sokmadan süzer, doğrudan kavanozlarız. Böylece polenin kokusu ve çiçeğin tadı kavanozda da kalır.</p>
+      </div>
+      <div class="b b-img reveal">
+        <img src="images/kovan.jpg" alt="Bitlis yaylasında arı kovanları" onerror="this.remove()">
+        <span>Bitlis yaylası</span>
+      </div>
+      <div class="b b-s reveal"><strong>Isıtılmaz</strong><span>Kavanoza soğuk süzülür.</span></div>
+      <div class="b b-s reveal"><strong>Karıştırılmaz</strong><span>Şeker şurubu ve katkı yok.</span></div>
+      <div class="b b-wide reveal"><strong>81 ile ücretsiz kargo</strong><span>Fiyatlara kargo dahildir. Kapınıza kadar gelir.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps-sec" id="siparis">
+  <div class="wrap">
+    <p class="eyebrow">Nasıl sipariş verilir</p>
+    <h2 class="reveal">Üç adımda sipariş</h2>
+    <ol class="steps">
+      <li class="reveal"><b>1</b><h3>Sepetini oluştur</h3><p>İstediğin balları sepete ekle, adedini seç.</p></li>
+      <li class="reveal"><b>2</b><h3>WhatsApp’tan gönder</h3><p>Sepet özeti hazır mesaj olarak bize ulaşır.</p></li>
+      <li class="reveal"><b>3</b><h3>Kapına gelsin</h3><p>Ödeme yöntemini seç, kapıda ya da kartla öde; biz kargolarız. 81 ile kargo ücretsiz.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="sss"><div class="wrap">
+  <p class="eyebrow">Aklına takılanlar</p>
+  <h2 class="reveal">Sıkça sorulan sorular</h2>
+  <div class="faq-list">
+    <details><summary>Kargo ücreti var mı?</summary><p>Hayır. Fiyatlara kargo dahildir; 81 ile ücretsiz gönderiyoruz.</p></details>
+    <details><summary>Kapıda ödeme yapabilir miyim?</summary><p>Evet. Kapıda nakit, kapıda kredi kartı, online kart ya da havale/EFT seçeneklerinden birini seçebilirsin.</p></details>
+    <details><summary>Süzme bal ile petek bal arasındaki fark nedir?</summary><p>Süzme bal peteğinden ayrılıp kavanoza süzülür. Petek bal ise peteğiyle birlikte, arının yaptığı haliyle gelir.</p></details>
+    <details><summary>Balı nasıl saklamalıyım?</summary><p>Serin ve kuru yerde, kapağı kapalı saklayın. Zamanla şekerlenmesi doğaldır; bal bozulmaz.</p></details>
+    <details><summary>Kuponları birleştirebilir miyim?</summary><p>Sepette aynı anda bir kupon geçerlidir. Sana en çok kazandıranı seç.</p></details>
+  </div>
+</div></section>
+
+<section class="cta" id="iletisim">
+  <div class="wrap reveal">
+    <h2>Sorun mu var? Bize yazın.</h2>
+    <p>Ürünler ve siparişler için arayabilir ya da WhatsApp’tan yazabilirsiniz.</p>
+    <p class="addr">Adres: Sincan / Ankara</p>
+    <div class="hero-cta">
+      <a class="btn btn-dark" href="tel:+905526360613">0552 636 0613</a>
+      <a class="btn btn-line" href="https://wa.me/905526360613" target="_blank" rel="noopener">WhatsApp’tan yaz</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div><a href="#" class="logo">Balemir</a><p>Bitlis’ten doğal bal.</p></div>
+  <div><p>Telefon / WhatsApp: <a href="tel:+905526360613">0552 636 0613</a></p><p>Adres: Sincan / Ankara</p><p>81 ile ücretsiz kargo</p></div>
+  <p class="copy">© 2026 Balemir</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Sepet">
+  <div class="drawer-head"><h3>Sepetin</h3><button id="closeCart" type="button">Kapat</button></div>
+  <div class="drawer-body">
+    <div id="cartItems"></div>
+    <div id="checkoutForm" hidden>
+      <h4>Kupon</h4>
+      <div class="coupon-row"><input id="couponInput" placeholder="Kupon kodu" autocomplete="off"><button type="button" id="applyCoupon">Uygula</button></div>
+      <p class="cmsg" id="couponMsg"></p>
+      <h4>Teslimat bilgileri</h4>
+      <input class="fld" id="fName" placeholder="Ad Soyad" autocomplete="name">
+      <input class="fld" id="fPhone" placeholder="Telefon (05xx xxx xx xx)" inputmode="tel" autocomplete="tel">
+      <textarea class="fld" id="fAddr" rows="2" placeholder="Açık adres (il / ilçe / mahalle)" autocomplete="street-address"></textarea>
+      <h4>Ödeme yöntemi</h4>
+      <div class="pay" id="payOpts">
+        <label><input type="radio" name="pay" value="cod_cash" checked><span><b>Kapıda nakit ödeme</b><small>Teslimatta kuryeye nakit ödersin</small></span></label>
+        <label><input type="radio" name="pay" value="cod_card"><span><b>Kapıda kredi kartı</b><small>Teslimatta kartla ödersin</small></span></label>
+        <label><input type="radio" name="pay" value="card"><span><b>Kredi kartı (online)</b><small>Güvenli ödeme linki WhatsApp’tan gönderilir</small></span></label>
+        <label><input type="radio" name="pay" value="eft"><span><b>Havale / EFT</b><small>IBAN bilgisi aşağıda gösterilir</small></span></label>
+      </div>
+      <div class="iban" id="ibanBox" hidden></div>
+    </div>
+  </div>
+  <div class="drawer-foot">
+    <div class="sumrow"><span>Ara toplam</span><span id="cartSub">0 ₺</span></div>
+    <div class="sumrow disc" id="discRow" hidden><span id="discLbl">Kupon</span><span id="cartDisc">0 ₺</span></div>
+    <div class="sumrow" id="feeRow" hidden><span>Kapıda ödeme ücreti</span><span id="cartFee">0 ₺</span></div>
+    <div class="sumrow"><span>Kargo</span><span class="ok">Ücretsiz</span></div>
+    <div class="total"><span>Toplam</span><strong id="cartTotal">0 ₺</strong></div>
+    <button class="btn btn-dark wide" id="checkout" type="button">Siparişi tamamla</button>
+    <p class="note">Sipariş özeti WhatsApp’tan bize iletilir.</p>
+  </div>
+</aside>
+<a class="wa-float" href="https://wa.me/905526360613" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+<div class="sticky-promo" id="stickyPromo"><span>🎁 İlk siparişe <b>%7 indirim</b>: HOSGELDIN</span><button type="button" data-coupon="HOSGELDIN">Uygula</button><button type="button" class="sp-x" id="spClose" aria-label="Kapat">×</button></div>
+<div class="popup" id="popup" hidden><div class="popup-box">
+  <button type="button" class="popup-x" id="popupClose" aria-label="Kapat">×</button>
+  <span class="flash-pill">🎁 HOŞ GELDİN HEDİYESİ</span>
+  <h3>Bitlis balına %7 indirim</h3>
+  <p>İlk siparişine özel kuponu hemen sepetine tanımla. Kargo zaten bizden.</p>
+  <button class="btn btn-dark" type="button" data-coupon="HOSGELDIN" id="popupUse">Kuponu al</button>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="urunler.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
